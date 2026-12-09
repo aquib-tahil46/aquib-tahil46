@@ -1,6 +1,6 @@
 # Hi, I'm Aquib Tahil 👋
 
-### Business Intelligence & Data Analytics | BI Analyst |Power BI Developer | Data Modeling,Governance & Visualization (Power BI+Tableau) | 4.5+ Years Analytics of 9.7 Years BFSI Domain | Microsoft PL-300 Certified
+### BI Analyst | Power BI Developer | Tableau | SQL | Microsoft PL-300 Certified | 4.5+ Years Analytics of 9.7 Years BFSI  
 
 I turn complex banking and financial data into clear, decision-ready insights — through intuitive Tableau and Power BI dashboards, robust SQL pipelines, and structured data storytelling.
 
