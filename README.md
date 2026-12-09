@@ -2,7 +2,7 @@
 
 ### BI Analyst | Power BI Developer | Tableau | SQL | Microsoft PL-300 Certified | 4.5 Years Analytics in 9.5 Years BFSI | Data Modeling, Governance & Visualization
 
-I turn complex banking and financial data into clear, decision-ready insights — through intuitive Tableau and Power BI dashboards, robust SQL pipelines, and structured data storytelling.
+I turn complex banking and financial data into clear, decision-ready insights — through intuitive Tableau and Power BI dashboards, robust SQL analysis, and structured data storytelling.
 
 📍 Based in **Kolkata, India** · Open to **Remote & On-site** opportunities
 
